@@ -1,0 +1,6 @@
+{
+  "name": "๙ไม่ต้องถาม๙",
+  "description": "โปรแกรมดูดวงไพ่ทาโรต์ ไม่ต้องถาม เพียงตั้งจิตอธิษฐานและเปิดไพ่ทีละใบเพื่อรับคำพยากรณ์ตั้งแต่ใบที่ 1 ถึงใบที่ 10",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
